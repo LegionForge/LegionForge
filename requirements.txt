@@ -47,7 +47,7 @@ duckduckgo-search~=6.0
 tavily-python~=0.8          # Tavily search provider (primary)
 
 # ── HTTP / Async ─────────────────────────────────────────────
-httpx~=0.28
+httpx~=0.29
 aiohttp~=3.14
 tenacity~=9.2                    # Retry logic for API calls
 fastapi~=0.162.3                 # Health/status endpoint
