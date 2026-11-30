@@ -15,7 +15,7 @@ langchain-anthropic~=1.7
 langchain-ollama~=1.0
 
 # ── Observability ────────────────────────────────────────────
-langsmith~=0.1
+langsmith~=0.16
 
 # ── Persistence — PostgreSQL ──────────────────────────────────
 langgraph-checkpoint-postgres~=3.0
