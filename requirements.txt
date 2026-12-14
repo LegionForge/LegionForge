@@ -10,7 +10,7 @@ langchain-core~=1.9               # ≥1.0.0 fixes CVE: langchain-core SSRF (Dep
 langchain-community~=0.4          # no 1.x release yet; stays on 0.3
 
 # ── LLM Provider Clients ─────────────────────────────────────
-langchain-openai~=1.0
+langchain-openai~=1.8
 langchain-anthropic~=1.7
 langchain-ollama~=1.0
 
