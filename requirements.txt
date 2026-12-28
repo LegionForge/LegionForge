@@ -55,7 +55,7 @@ uvicorn~=0.49                    # ASGI server for health endpoint
 
 # ── Gateway (Phase 8) ────────────────────────────────────────
 sse-starlette~=3.4              # Server-Sent Events for LangGraph streaming
-bcrypt~=4.0                     # API key hashing (bcrypt; passlib 1.7 incompatible with bcrypt 5.x)
+bcrypt~=5.1                     # API key hashing (bcrypt; passlib 1.7 incompatible with bcrypt 5.x)
 
 # ── Auth Backends (Phase 12) ──────────────────────────────────
 ldap3~=2.9                      # LDAP / Active Directory auth (LDAPBackend)
